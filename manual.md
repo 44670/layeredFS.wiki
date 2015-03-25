@@ -2,7 +2,7 @@
 
 # Introduction
 
-layeredFS is a feature of NTR CFW, which allows you make translations on genuine game cards.This tool allows you generate layeredFS translation data.
+layeredFS is a translate solution of NTR CFW, which allows you make translations on genuine game cards.This tool allows you generate layeredFS translation data.
 
 layeredFS supports NTR 1.0/NTR 2.0 and any version in future.
 
