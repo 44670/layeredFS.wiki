@@ -11,7 +11,7 @@ layeredFS supports NTR 1.0/NTR 2.0 and any version in future.
 
 layeredFS works as a in-game-plugin, it will redirect the access of romfs files to SD card, when the application are accessing a romfs file, it will check if there is file in same name on SD card. If the file on SD card exists, the access of the romfs file will be redirected on it. 
 
-# 使用方法
+# How to build translation data
 
 Requirements:
 
