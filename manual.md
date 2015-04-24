@@ -24,7 +24,7 @@ python 2.7: https://www.python.org/
  3. Copy to workdir\
 layeredfs.plg to SDCard, the path is plugin\GAMEID\layeredfs.plg .
  4. Prepare translation data. Copy the files which are different from original version to the folder you entered in Step 2 on SD card. (Copying unchanged files is not essential.)
- 5. The screen fill flashes green when the genuine card runs, the layeredfs plugin will be loaded and start redirecting file accesses.
+ 5. The screen will flashes green when the genuine card runs, the layeredfs plugin will be loaded and start redirecting file accesses.
 
  
  
